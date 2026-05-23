@@ -4,9 +4,9 @@ tenho 25 anos, estou estudando Desenvolvimento de Sistema desde 2023 como Web De
 Atualmente estou cursando Ciência da Computação na faculdade Estácio, me aperfeiçoando cada vez mais na area.
 
 <div>
-  <a target="_blank" href="https://www.instagram.com/srisidoro?igsh=aDdtaDI2MnBzODNv target="_blank"><img align="center" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
-  <a target="_blank" href="mailto:marcelodantonio23@gmail.com" ><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a target="_blank" href="https://www.linkedin.com/in/marcelo-d-antonio-74204531a/"><img align="center" height="100rem" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original-wordmark.svg" alt="Linkedin"" /></a>
+  <a href="https://www.instagram.com/srisidoro?igsh=aDdtaDI2MnBzODNv" target="_blank"><img align="center" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+  <a href="mailto:marcelodantonio23@gmail.com" target="_blank"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/marcelo-d-antonio-74204531a/" target="_blank"><img align="center" height="100rem" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original-wordmark.svg" alt="Linkedin"/></a>
 </div>
 
 ##
