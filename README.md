@@ -1,7 +1,7 @@
 ### Olá, me chamo Marcelo Isidoro
 tenho 25 anos, estou estudando Desenvolvimento de Sistema desde 2023 como Web Developer Front-end. Sempre tive uma grande facilidade na área da Tecnologia e estou sempre em busca de me aprimorar e ampliar meus conhecimentos na área de desenvolvimento.
 
-Atualmente estou cursando Ciência da Computação na faculdade Estácio, me aperfeiçoando cada vez mais na area.
+Atualmente estou cursando Ciência da Computação na faculdade Estácio, me aperfeiçoando cada vez mais na área.
 
 <div>
   <a href="https://www.instagram.com/srisidoro?igsh=aDdtaDI2MnBzODNv" target="_blank"><img align="center" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
@@ -20,6 +20,7 @@ Skills and Tools
   <img height="80rem" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="Figma" />
   <img height="80rem" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original-wordmark.svg" alt="vscode" />
   <img height="80rem" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="git" /> 
+  <img height="95rem" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original-wordmark.svg" alt="tailwild-css" />
  </div>
 
 ##
@@ -30,6 +31,12 @@ Learning
   <img height="80rem" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP" />
   <img height="80rem" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" alt="React" />
   <img height="80rem" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" alt"vitejs" />
+  <img height="80rem" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" alt="sass"/>
+  <img height="80rem" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS" />
+  <img height="80rem" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" alt="kotlin" />
+  <img height="80rem" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" alt="flutter" />
+  <img height="80rem" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/reactnative/reactnative-original-wordmark.svg" alt="react native" />
+          
 </div>
 
 ##
@@ -38,6 +45,5 @@ Interested in
 <div><br>
  <img height="95rem" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" />
  <img height="95rem" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original-wordmark.svg" alt="laravel" />
- <img height="95rem" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original-wordmark.svg" alt="tailwild-css" />
- <img height="80rem" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" alt="sass"/>
+
 </div>
